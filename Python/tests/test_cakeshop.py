@@ -1,5 +1,6 @@
 from src.cakeshop import order
 
 
-def test_a_small_cake_ordered_monday_is_delivered_wednesday():
+def test_small_cake_delivery_date():
     result = order("small")
+    # TODO: Finish this test
