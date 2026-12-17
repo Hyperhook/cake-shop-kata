@@ -1,4 +1,4 @@
-from .cakeshop import order
+from cakeshop.cakeshop import order
 
 
 def test_small_cake_delivery():
